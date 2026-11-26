@@ -1,9 +1,0 @@
-data/MMDocRAG/0/quote_id_fig1.md
-data/MMDocRAG/0/quote_id_fig4.md
-data/MMDocRAG/0/quote_id_text12.md
-data/MMDocRAG/0/quote_id_text5.md
-data/MMDocRAG/0/quote_id_fig8.md
-data/MMDocRAG/0/quote_id_fig7.md
-data/MMDocRAG/0/quote_id_fig3.md
-data/MMDocRAG/0/quote_id_fig2.md
-data/MMDocRAG/3/quote_id_text10.md
